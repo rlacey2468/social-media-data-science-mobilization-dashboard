@@ -2,10 +2,7 @@
 
 **An interactive analytics dashboard that measures how political talk on Bluesky, YouTube and Twitch relates to real-world US protest activity.**
 
-🔗 **Live demo:** [your-app.streamlit.app](https://your-app.streamlit.app) <!-- replace after deploying -->
-
-![Dashboard overview](docs/overview.png)
-
+Screenshots in demo_data
 ---
 
 ## Overview
