@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas>=2.2
+numpy
+plotly
+scipy
+sqlalchemy>=2.0
+psycopg2-binary
+python-dotenv

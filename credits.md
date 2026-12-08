@@ -1,0 +1,33 @@
+# Credits
+
+- atproto - Bluesky session client creation
+- YouTube Data API v3 - accessing YouTube data
+- Helix - accessing Twitch data
+- OAuth2 - Twitch Helix API access tokens
+- requests - accessing APIs
+- zstandard - compressing .json data
+- os - file reading/writing and environment variables
+- json - parsing/writing JSON structures
+- csv - organizing data into .csv
+- re - extracting hashtag strings with regex
+- datetime - parsing/processing timestamps
+- time - rate limit handling and timing
+- collections - specialized container datatypes
+- pathlib - filesystem paths
+- zoneinfo - IANA time zone support
+- io - in-memory buffer for bulk ID upload
+- chatdownloader - Twitch chat collection
+- random - simple random sampling
+- openrouter - OpenRouter's Decisions API
+- typesafe - model querying
+- openai - model communication
+- pandas - data processing and aggregation
+- numpy - numerical operations
+- matplotlib - plots/graphs
+- streamlit - interactive dashboard
+- sqlalchemy - PostgreSQL connections and queries
+- psycopg2-binary - PostgreSQL driver
+- python-dotenv - loading credentials from .env
+- plotly - interactive charts and heatmaps
+- scipy - statistical tests
+- GDELT - US protest event data
